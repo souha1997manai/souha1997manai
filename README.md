@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  ✉️ <a href="mailto:souha.manai@esprit.tn"><strong>souha.manai@esprit.tn</strong></a>
+  ✉️Email: <a href="mailto:souha.manai@esprit.tn"><strong>souha.manai@esprit.tn</strong></a>
 </p>
 
 ---
