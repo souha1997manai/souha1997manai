@@ -17,3 +17,19 @@
 <p align="center">
   ✉️ <a href="mailto:souha.manai@esprit.tn"><strong>souha.manai@esprit.tn</strong></a>
 </p>
+
+---
+
+## `>_` Contact
+
+| Channel | Link |
+| :--- | :--- |
+| **LinkedIn** | [in/souhamanai2027](https://www.linkedin.com/in/souhamanai2027) |
+| **GitHub** | [github.com/souha1997manai](https://github.com/souha1997manai) |
+| **Email** | [souha.manai@esprit.tn](mailto:souha.manai@esprit.tn) |
+
+<div align="center">
+
+*Open to connecting on cybersecurity, SOC operations, DFIR, threat hunting, and defensive engineering.*
+
+</div>
