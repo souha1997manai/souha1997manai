@@ -5,7 +5,8 @@
 
 **Cybersecurity Engineering Student | SOC & Threat Detection | DFIR & Threat Hunting**
 
-*Passionate about detecting threats, investigating incidents, and defending digital systems and networks.*
+*Passionate about understanding threats and engineering resilient defenses that protect digital systems and networks.*
+
 
 <!-- Action Badge & Email -->
 <p align="center">
