@@ -26,7 +26,6 @@
 | Channel | Link |
 | :--- | :--- |
 | **LinkedIn** | [in/souhamanai2027](https://www.linkedin.com/in/souhamanai2027) |
-| **GitHub** | [github.com/souha1997manai](https://github.com/souha1997manai) |
 | **Email** | [souha.manai@esprit.tn](mailto:souha.manai@esprit.tn) |
 
 <div align="center">
