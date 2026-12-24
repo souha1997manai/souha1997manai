@@ -7,28 +7,25 @@
 
 *Passionate about understanding threats and engineering resilient defenses that protect digital systems and networks.*
 
+----
 
-<!-- Action Badge & Email -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/souhamanai2027" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+<h2 align="center"><code>&gt;_</code> Contact</h2>
 
 <p align="center">
-  ✉️Email: <a href="mailto:souha.manai@esprit.tn"><strong>souha.manai@esprit.tn</strong></a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" valign="middle" alt="LinkedIn" />
+  <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/souhamanai2027">in/souhamanai2027</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" valign="middle" alt="Email" />
+  <strong>Email:</strong> <a href="mailto:souha.manai@esprit.tn">souha.manai@esprit.tn</a>
+  <br><br>
+  <img src="https://cdn.simpleicons.org/github/181717" width="18" height="18" valign="middle" alt="GitHub" />
+  <strong>GitHub:</strong> <a href="https://github.com/souha1997manai">github.com/souha1997manai</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/hackthebox/00C853" width="18" height="18" valign="middle" alt="HackerDNA" />
+  <strong>HackerDNA:</strong> <a href="https://hackerdna.com/users/souha">hackerdna.com/users/souha</a>
 </p>
 
 ---
-
-## `>_` Contact
-
-| Channel | Link |
-| :--- | :--- |
-| **LinkedIn** | [in/souhamanai2027](https://www.linkedin.com/in/souhamanai2027) |
-| **Email** | [souha.manai@esprit.tn](mailto:souha.manai@esprit.tn) |
-
-<div align="center">
 
 *Open to connecting on cybersecurity, SOC operations, DFIR, threat hunting, and defensive engineering.*
 
