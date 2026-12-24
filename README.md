@@ -3,13 +3,20 @@
 <!-- Header Banner / Name -->
 # Souha Manai 💻🔐
 
-**Cybersecurity Engineering Student | SOC & Threat Detection | DFIR & Threat Hunting**
+**Final-Year Cybersecurity Engineering Student**
 
-*Passionate about understanding threats and engineering resilient defenses that protect digital systems and networks.*
+<div align="center">
 
-----
+<!-- Aesthetic Typing Header -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00E676&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Souha+Manai;Cybersecurity+Engineering+Student;Red+%7C+Blue+%7C+Cloud+%7C+DevSecOps" alt="Typing SVG" />
 
-<h2 align="center"><code>&gt;_</code> Contact</h2>
+
+
+<br>
+
+*Passionate about understanding threats and engineering resilient defenses that protect digital systems and networks*
+
+<br>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" valign="middle" alt="LinkedIn" />
@@ -27,6 +34,6 @@
 
 ---
 
-*Open to connecting on cybersecurity, SOC operations, DFIR, threat hunting, and defensive engineering.*
+*Open to connecting on CYBERSECURITY : SOC operations, DFIR, ethical hacking, IAM, network security, and everything in between.*
 
 </div>
