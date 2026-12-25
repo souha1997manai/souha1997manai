@@ -3,7 +3,7 @@
 <!-- Header Banner / Name -->
 # Souha Manai 
 
-**Final-Year Cybersecurity Engineering Student💻🔐**
+**Final-Year Cybersecurity Engineering Student🔐**
 <br>
 <div align="center">
 
