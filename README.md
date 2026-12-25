@@ -5,8 +5,6 @@
 
 **Final-Year Cybersecurity Engineering Student**
 
-*Passionate about understanding threats and engineering resilient defenses that protect digital systems and networks*
-
 <br>
 <div align="center">
 
