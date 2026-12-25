@@ -34,6 +34,6 @@
 
 ---
 
-*Open to connecting on CYBERSECURITY : SOC operations, DFIR, ethical hacking, IAM, network security, and everything in between.*
+*Open to connecting on cybersecurity and everything beyond..*
 
 </div>
