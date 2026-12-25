@@ -4,12 +4,11 @@
 # Souha Manai 💻🔐
 
 **Final-Year Cybersecurity Engineering Student**
-
 <br>
 <div align="center">
 
 <!-- Aesthetic Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00E676&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Souha+Manai;I+Love+Cybersecurity" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00E676&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Souha;I+Love+Cybersecurity" alt="Typing SVG" />
 
 
 
