@@ -8,7 +8,7 @@
 <div align="center">
 
 <!-- Aesthetic Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00E676&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Souha+Manai;Cybersecurity+Engineering+Student;Red+%7C+Blue+%7C+Cloud+%7C+DevSecOps" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00E676&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Souha+Manai;I+Love+Cybersecurity" alt="Typing SVG" />
 
 
 
