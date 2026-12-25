@@ -5,6 +5,9 @@
 
 **Final-Year Cybersecurity Engineering Student**
 
+*Passionate about understanding threats and engineering resilient defenses that protect digital systems and networks*
+
+<br>
 <div align="center">
 
 <!-- Aesthetic Typing Header -->
@@ -13,11 +16,6 @@
 
 
 <br>
-
-*Passionate about understanding threats and engineering resilient defenses that protect digital systems and networks*
-
-<br>
-
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" valign="middle" alt="LinkedIn" />
   <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/souhamanai2027">in/souhamanai2027</a>
